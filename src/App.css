@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f5f5;
+}
+
+.container {
+  padding: 30px;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: black;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 14px;
+  color: black;
+}
+
+input {
+  width: 300px;
+  padding: 6px;
+  font-size: 14px;
+}
+
+.row {
+  display: flex;
+  gap: 20px;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 7px 14px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
